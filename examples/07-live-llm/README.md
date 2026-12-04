@@ -5,7 +5,7 @@ Live LLM propose edge (HTTPS \(E\)) + pure-Aura topology delivery.
 ## Providers
 
 ```bash
-# MiniMax-M3
+# MiniMax-M4
 source ./scripts/env-minimax.sh
 ./scripts/run-aura.sh examples/07-live-llm/main.aura
 
