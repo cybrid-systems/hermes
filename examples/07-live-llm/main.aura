@@ -2,7 +2,7 @@
 ;
 ; Live LLM propose edge denseness (HTTPS E).
 ;
-;   source ./scripts/env-minimax.sh   # MiniMax-M3
+;   source ./scripts/env-minimax.sh   # MiniMax-M4
 ;   # or: source ./scripts/env-deepseek.sh  # deepseek-v4-flash
 ;   ./scripts/run-aura.sh examples/07-live-llm/main.aura
 ;
